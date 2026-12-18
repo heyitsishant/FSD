@@ -1,0 +1,135 @@
+
+  export const jobs = [
+  {
+    id: 1,
+    title: "Frontend Developer",
+    company: "Google",
+    location: "Bangalore, India",
+    salary: "8-12 LPA",
+    experience: "0-2 Years",
+    jobType: "Full Time",
+    skills: ["HTML", "CSS", "JavaScript", "React"],
+    description: "Develop and maintain user-friendly web applications.",
+    vacancies: 5,
+    postedDate: "2 days ago"
+  },
+  {
+    id: 2,
+    title: "Backend Developer",
+    company: "Microsoft",
+    location: "Hyderabad, India",
+    salary: "10-15 LPA",
+    experience: "1-3 Years",
+    jobType: "Full Time",
+    skills: ["Node.js", "Express", "MongoDB", "SQL"],
+    description: "Build and maintain server-side applications and APIs.",
+    vacancies: 3,
+    postedDate: "1 day ago"
+  },
+  {
+    id: 3,
+    title: "Full Stack Developer",
+    company: "Amazon",
+    location: "Bangalore, India",
+    salary: "12-18 LPA",
+    experience: "2-4 Years",
+    jobType: "Full Time",
+    skills: ["React", "Node.js", "MongoDB", "JavaScript"],
+    description: "Work on both frontend and backend development.",
+    vacancies: 4,
+    postedDate: "3 days ago"
+  },
+  {
+    id: 4,
+    title: "UI/UX Designer",
+    company: "Adobe",
+    location: "Noida, India",
+    salary: "6-10 LPA",
+    experience: "0-2 Years",
+    jobType: "Full Time",
+    skills: ["Figma", "Adobe XD", "Photoshop"],
+    description: "Design creative and user-friendly interfaces.",
+    vacancies: 2,
+    postedDate: "5 days ago"
+  },
+  {
+    id: 5,
+    title: "React Developer",
+    company: "Infosys",
+    location: "Pune, India",
+    salary: "5-9 LPA",
+    experience: "Fresher",
+    jobType: "Full Time",
+    skills: ["React", "JavaScript", "CSS", "HTML"],
+    description: "Create reusable React components and web interfaces.",
+    vacancies: 6,
+    postedDate: "Today"
+  },
+  {
+    id: 6,
+    title: "Python Developer",
+    company: "TCS",
+    location: "Mumbai, India",
+    salary: "4-8 LPA",
+    experience: "0-2 Years",
+    jobType: "Full Time",
+    skills: ["Python", "Django", "Flask", "SQL"],
+    description: "Develop applications using Python and backend frameworks.",
+    vacancies: 3,
+    postedDate: "4 days ago"
+  },
+  {
+    id: 7,
+    title: "Java Developer",
+    company: "Wipro",
+    location: "Chennai, India",
+    salary: "6-10 LPA",
+    experience: "1-3 Years",
+    jobType: "Full Time",
+    skills: ["Java", "Spring Boot", "MySQL"],
+    description: "Develop scalable enterprise applications.",
+    vacancies: 4,
+    postedDate: "6 days ago"
+  },
+  {
+    id: 8,
+    title: "Data Analyst",
+    company: "Deloitte",
+    location: "Gurgaon, India",
+    salary: "7-11 LPA",
+    experience: "0-2 Years",
+    jobType: "Hybrid",
+    skills: ["Python", "Excel", "SQL", "Power BI"],
+    description: "Analyze business data and prepare reports.",
+    vacancies: 2,
+    postedDate: "Today"
+  },
+  {
+    id: 9,
+    title: "Software Engineer Intern",
+    company: "Flipkart",
+    location: "Bangalore, India",
+    salary: "25K-40K/month",
+    experience: "Fresher",
+    jobType: "Internship",
+    skills: ["JavaScript", "React", "DSA"],
+    description: "Work with the engineering team on real-world projects.",
+    vacancies: 10,
+    postedDate: "Yesterday"
+  },
+  {
+    id: 10,
+    title: "MERN Stack Developer",
+    company: "Accenture",
+    location: "Hyderabad, India",
+    salary: "6-12 LPA",
+    experience: "1-2 Years",
+    jobType: "Remote",
+    skills: ["MongoDB", "Express", "React", "Node.js"],
+    description: "Build full-stack applications using MERN technology.",
+    vacancies: 3,
+    postedDate: "2 days ago"
+  }
+];
+
+export default jobs;
