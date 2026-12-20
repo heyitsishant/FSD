@@ -9,6 +9,7 @@ import { MainLayout } from './components/MainLayout';
 import { Navbar } from './components/NavBar';
 import { JobDetails } from './components/JobDetails';
 import { JobApplied } from './components/JobApplied'; 
+import { ApplyJob } from './components/ApplyJob';
 function App() {
 
 
@@ -25,6 +26,8 @@ function App() {
       <Route path="/about" element={<About />} />
 
       <Route path ="/jobs/:id" element={<JobDetails />} />
+
+      <Route path="/jobs/:id/application" element ={<ApplyJob />}/>
 
       <Route path = "/jobs/:id/applied" element={<JobApplied />}/>
 
